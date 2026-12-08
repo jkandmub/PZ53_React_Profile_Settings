@@ -41,7 +41,7 @@ button.danger {
 input {
   width: 100%;
   padding: 13px 14px;
-  border: 1px solid #d8dcec;
+  border: 1px solid hwb(228 84% 4%);
   border-radius: 11px;
   background: #f9faff;
   outline: 0;
@@ -98,7 +98,7 @@ h2 {
   margin: 0 0 12px;
 }
 .muted {
-  color: #7a839a;
+  color: hsl(223, 60%, 94%);
 }
 .pill {
   display: inline-block;
@@ -138,7 +138,7 @@ h2 {
   margin: 12px 0;
 }
 .status {
-  color: #6d7892;
+  color: hwb(222 69% 7%);
   font-size: 14px;
 }
 .profile {
@@ -152,7 +152,7 @@ h2 {
   border-color: #303865;
 }
 .profile.dark .muted {
-  color: #bac2e0;
+  color: hwb(227 85% 4%);
 }
 .profile.dark input {
   background: #2b3157;
